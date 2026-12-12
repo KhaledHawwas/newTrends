@@ -1,0 +1,8 @@
+"""Project-wide configuration constants."""
+
+PASSING_GRADE = 60
+
+GPA_CREDIT_THRESHOLD = 3.0
+MAX_CREDITS_HIGH_GPA = 18
+MAX_CREDITS_LOW_GPA = 15
+LEVEL_STEP_LIMIT = 100
